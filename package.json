@@ -2,9 +2,9 @@
   "name": "matheusmoreira.com",
   "dependencies": {
     "prettier": "^3.9.6",
-    "pugneum": "2.0.0",
-    "pugneum-feed": "1.0.3",
+    "pugneum": "3.0.0",
+    "pugneum-feed": "2.0.0",
     "pugneum-filter-prismjs": "1.1.1",
-    "pugneum-mixins": "2.0.0"
+    "pugneum-mixins": "3.0.0"
   }
 }
